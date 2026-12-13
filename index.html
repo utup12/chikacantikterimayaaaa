@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Chika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Latar belakang partikel bintang/kelopak -->
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+
+  <!-- Kontrol Musik -->
+  <button id="music-toggle" class="music-btn hidden" aria-label="Putar atau jeda musik">
+    <span class="music-icon">♪</span>
+    <span class="music-label">Musik: Nyala</span>
+  </button>
+  <!-- Ganti src dengan file musik lokal di folder audio/musik.mp3 -->
+  <audio id="bg-music" loop>
+    <source src="audio/musik.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- 1. HERO / OPENING SCREEN -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <div id="envelope" class="envelope" aria-hidden="true">
+        <div class="envelope-flap"></div>
+        <div class="envelope-pocket"></div>
+        <div class="envelope-heart">💌</div>
+      </div>
+      <p class="eyebrow">Halo NI KADEK CHIKA PRADNYA PARAMITA ❤️</p>
+      <h1>Ada sesuatu yang sudah lama ingin aku sampaikan.</h1>
+      <p class="subtitle">
+        Luangkan waktu sebentar, nyalakan suaranya, dan baca pelan-pelan ya.
+      </p>
+      <button id="start-btn" class="btn btn-primary">Buka Suratnya</button>
+    </div>
+  </section>
+
+  <!-- KONTEN UTAMA (muncul setelah tombol Buka diklik) -->
+  <main id="main-content" class="hidden-content">
+    <!-- 2. TIMELINE / MEMORY LANE -->
+    <section class="section timeline-section">
+      <div class="container">
+        <h2 class="section-title reveal">Jejak Kecil Kita</h2>
+        <p class="section-desc reveal">
+          Beberapa momen sederhana yang diam-diam selalu aku ingat.
+        </p>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <span class="timeline-date">💌 Momen Pertama</span>
+            <h3>Awal Kenalan</h3>
+            <p>
+              Inget gak waktu momen pertama kita kenalan di Telegram? Waktu itu aku
+              iseng iseng main leomatch. Terus aku ketemu kamu, kita chatan sampe
+              lanjut ke Instagram. Kukira ceritanya hanya sebatas itu saja, kita
+              hanya menjadi penonton story, kemudian balas story, berharap mungkin
+              percakapannya bisa lebih jauh. Setelah aku kelar KKN aku merasa
+              ternyata butuh ya seseorang yang mendampingi jalanku, menemani aku
+              setiap keluh kesah. Lalu aku minta WhatsAppmu untuk pertama kalinya,
+              mulai mengobrol denganmu di WhatsApp.
+            </p>
+          </article>
+
+          <article class="timeline-card reveal">
+            <span class="timeline-date">📞 Momen Kedua</span>
+            <h3>Mulai Mengenalmu</h3>
+            <p>
+              Jujur aku malu orangnya karena sudah lama enggak telepon cewek waktu
+              itu. Jadi aku memberanikan diri untuk pertama kali mengobrol dengan
+              kamu. Jujur aku masih nervous sehingga waktu di awal-awal mungkin
+              percakapan kita enggak se-menyenangkan sekarang. Mohon maaf, aku
+              mulai tertarik padamu. Jujur aku menilai dulu bagaimana kamu
+              orangnya, apakah sudah cocok denganku. Sehingga aku terus berpikir
+              apakah selama ini aku sudah menemukannya. Pada umurku yang sekarang,
+              mendengar cerita-ceritamu membuatku kagum. Kamu orangnya lumayan
+              dewasa, baik, cantik, pintar, rajin organisasinya, kuliahnya rajin.
+              Itu merupakan nilai yang sangat plus bagiku. Hingga setelah berpikir
+              panjang akhirnya aku memutuskan untuk menyatakannya hari ini.
+            </p>
+          </article>
+
+          <article class="timeline-card reveal">
+            <span class="timeline-date">✨ Hari Ini</span>
+            <h3>Berani Jujur</h3>
+            <p>
+              Dulu aku pernah bilang Baswara (2026) said: umurku yang sekarang itu
+              bukanlah untuk main-main soal hubungan. Makanya aku berpikir panjang
+              sebelum membuat keputusan ini. Kamu juga pernah bilang: "Nyatakan
+              saja kalau suka sama orang, jangan dipendam" (Paramita, 2026). Aku
+              sudah siap apapun jawabanmu hari ini. Aku ingin kita lebih serius
+              bukan sekedar teman telpon. Ya istilahnya berpacaran. Tapi aku tidak
+              akan mengekangmu dan tidak akan memaksamu. Aku suka kamu itu dari
+              semua karakter dan obrolan kita, bukan hanya sekadar coba-coba untuk
+              memulai denganmu, tapi benar-benar aku mulai jatuh cinta kepadamu.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE LETTER -->
+    <section class="section letter-section">
+      <div class="container">
+        <div class="letter-card reveal">
+          <p class="letter-greeting">Untuk Chika,</p>
+          <div id="letter-body" class="letter-body">
+            <p class="typewriter-target" data-text="Aku tahu mungkin ini terdengar tiba-tiba, tapi aku tidak ingin terus menyimpannya sendirian. Aku suka caramu berpikir, caramu bercerita, dan caramu menjadi diri sendiri."></p>
+            <p class="typewriter-target" data-text="Apa pun jawabanmu nanti, aku tetap bersyukur pernah mengenalmu sebaik ini."></p>
+          </div>
+          <p class="letter-sign">— Dari seseorang yang tulus mengagumimu</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THE QUESTION -->
+    <section id="question-section" class="section question-section">
+      <div class="container question-box reveal">
+        <h2>Maukah kamu mencoba melangkah lebih jauh bersamaku?</h2>
+        <p class="question-sub">
+          Tidak perlu terburu-buru, aku hanya ingin tahu isi hatimu.
+        </p>
+        <div class="action-buttons" id="action-area">
+          <button id="yes-btn" class="btn btn-primary btn-yes">
+            Ya, Mauuuuuuuu
+          </button>
+          <button id="no-btn" class="btn btn-secondary btn-no">
+            Belum dulu
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CELEBRATION / ENDING SCREEN -->
+    <section id="celebration" class="section celebration-section hidden">
+      <div class="container celebration-card">
+        <div class="heart-badge">♥</div>
+        <h2>Terima kasih sudah memberi kesempatan ini, Chika!</h2>
+        <p>
+          Hari ini (<span id="auto-date"></span>) resmi jadi salah satu hari
+          terbaikku. Aku janji akan menjaga kepercayaanmu baik-baik.
+        </p>
+
+        <div class="reply-box">
+          <label for="reply-input">Tulis pesan singkat untukku (opsional):</label>
+          <textarea
+            id="reply-input"
+            rows="3"
+            placeholder="Ketik sesuatu di sini..."
+          ></textarea>
+          <button id="send-wa-btn" class="btn btn-primary">
+            Kirim via WhatsApp
+          </button>
+        </div>
+        <div id="flying-bird" class="flying-bird hidden" aria-hidden="true">
+          <span class="bird-body">🕊️</span>
+          <span class="bird-letter">💌</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
