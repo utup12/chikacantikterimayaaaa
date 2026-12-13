@@ -1,5 +1,5 @@
 // Ganti dengan nomor WhatsApp kamu (format internasional tanpa +, contoh: 6281234567890)
-const WHATSAPP_NUMBER = "6281234567890";
+const WHATSAPP_NUMBER = "6285800302847";
 
 const startBtn = document.getElementById("start-btn");
 const heroSection = document.getElementById("hero");
